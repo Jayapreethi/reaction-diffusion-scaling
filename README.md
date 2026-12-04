@@ -28,7 +28,7 @@ Key features:
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/reaction-diffusion-gpu.git
+git clone https://github.com/jayapreethi/reaction-diffusion-gpu.git
 cd reaction-diffusion-gpu
 
 # Create virtual environment
